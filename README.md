@@ -76,7 +76,6 @@ A growth agency working with SaaS, travel and health brands in several countries
 - **Clinic data → CRM → ad platforms.** For a chain of dental clinics, a Cloudflare Worker syncs patients and visits from their practice software every night, matches them to CRM leads and sends each conversion to Meta and Google once per person. New logic ships behind a switch and runs in shadow mode for a night before going live. The same data feeds the client's dashboard and monthly KPIs.
 - **WhatsApp and Instagram bots** for the same chain: out-of-hours lead intake and 48 h / 24 h visit confirmations, live in the CRM. I also wrote the architecture for the next step, an LLM conversational bot.
 - **Gym booking-system integrations** for a group of three gyms: automatic direct-debit (SEPA) assignment, a daily sync of new memberships into Google Sheets and the email tool with Slack alerts when something is missed, and lead routing so each centre's WhatsApp gets its own first message.
-- **Weekly reports written by AI agents.** Two scheduled Claude runs pull Google Ads, LinkedIn and the client's tracker and draft a health insurer's executive summary. The runbook has one rule above the rest: never invent a number. I review and send.
 - **Server-side tracking** for a beauty salon: bookings and payments from their POS sent to the Meta Conversions API through n8n.
 - Day to day, campaign work on Google, Bing, Meta and LinkedIn for international clients, including Black Friday for a vacation-rental SaaS across several countries.
 
