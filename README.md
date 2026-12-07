@@ -1,55 +1,103 @@
-![My Profile Picture](https://github.com/Yoyito3D1/Yoyito3D1/blob/main/Background_Renewed.png?raw=true)
+<img src="https://github.com/Yoyito3D1/Yoyito3D1/blob/main/Background_Renewed.png?raw=true" alt="Jon Jordi Salvadó" width="100%">
 
-## Hi, I'm Jon Jordi 👋
+# Jon Jordi Salvadó
 
-I build **AI agents, automations and data pipelines** that take repetitive work off people's plates.
-Computer Science graduate from Universitat Rovira i Virgili, based in Tarragona, Spain.
+Software engineer in Tarragona, Spain. I build automations, AI agents and data pipelines, mostly in TypeScript/JavaScript and Python, and I like them measured, tested and cheap to run.
 
-- 🤖 **Now:** automation, API integrations, AI agents and data pipelines in JavaScript/Node.js at **Parrot Partners**
-- 🔐 **Cisco CyberOps Associate**; hackathons in AI (URV × T-Systems 2026) and cybersecurity (Stronghold PI 2025)
-- 🎯 **Most interested in:** AI, automation and full-stack engineering
+My job title at Parrot Partners says *growth*, but most of what I ship there is code: integrations between the tools our clients run on, server-side conversion tracking, WhatsApp bots and scheduled AI agents that write reports.
 
----
+**Open to** AI engineer, automation or full-stack / backend roles. Remote from Spain, or hybrid around Tarragona, Reus or Barcelona.
 
-## 🚀 Featured projects
-
-**🖼️ [PDF Watermark Remover](https://github.com/Yoyito3D1/PDF-Watermark-Remover)** · Python · FastAPI · React
-Removes pale watermarks from scanned PDFs: each page is turned into an image, cleaned pixel by pixel, and rebuilt into a clean PDF.
-
-**🚲 [Patinfly](https://github.com/Yoyito3D1/ASM34-Patinfly)** · Kotlin · Jetpack Compose · Room · Retrofit
-Android bike-rental app with real-time availability, rentals and reservations, built with Clean Architecture.
-
-**🌦️ [Distributed weather processing](https://github.com/Yoyito3D1/SD-P1-Distributed-Weather-Data-Processing-System)** · Python · gRPC · RabbitMQ · Redis
-Client-server system comparing direct (gRPC) and publish/subscribe (RabbitMQ) messaging. Its sibling is a [sharded key-value store](https://github.com/Yoyito3D1/SD-P2-Distributed-Sharded-Database-System) with replication and fault tolerance.
-
-**🧠 [Neural network classifier](https://github.com/Yoyito3D1/AI-P3-Neural-Networks)** · Python · Jupyter
-Predicts sex from clinical and demographic data, improved step by step through better preprocessing and architecture.
+[LinkedIn](https://www.linkedin.com/in/jon-jordi-salvadó-pérez-0a6419303/) · [jonjordi.salvadoperez@gmail.com](mailto:jonjordi.salvadoperez@gmail.com) · [Ask my portfolio a question ↗](https://yoyito3d1.github.io/rag-portfolio/)
 
 ---
 
-## 🛠️ Tech stack
+## Side projects
 
-**Languages:** JavaScript · TypeScript · Python · SQL · Java · Kotlin · C
-**Web & backend:** Node.js · React · FastAPI · REST APIs
-**AI & data:** AI agents · LLM APIs · data pipelines · pandas · NumPy
-**Databases:** PostgreSQL · MySQL · SQLite · Redis
-**Tools:** Git · Docker · Linux · GitHub Actions · n8n
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Ask about Jon: a RAG from scratch](https://github.com/Yoyito3D1/rag-portfolio)
+
+Ask a question about my experience and the page shows every step it takes to answer: the embedding, the passages it retrieved on a 2-D map, the exact prompt and the cited answer.
+
+Chunking, cosine search and prompt building are written by hand, with no LangChain and no vector database. An eval in English, Catalan and Spanish gates every deploy: right passage cited, unanswerable questions refused, prompt injection rejected. It runs on free tiers for €0.
+
+`Python` `NumPy` `TypeScript` `Cloudflare Workers AI` `GitHub Actions`
+
+**[Live demo](https://yoyito3d1.github.io/rag-portfolio/)**
+
+</td>
+<td width="50%" valign="top">
+
+### [Self-driving car](https://github.com/Yoyito3D1/self-driving-car)
+
+A car that teaches itself to drive through traffic: a small neural network evolved by a genetic algorithm, in vanilla JavaScript with zero dependencies.
+
+The tutorial gets a car moving. Most of my work went into making the learning reliable and measurable: seeded tracks, elitism enforced by tests, a headless trainer and a benchmark of 50 tracks training never sees. The demo brain clears 50/50 of them on straight roads and 49/50 on curves. Every design choice is backed by a table of runs in the README.
+
+`JavaScript` `Canvas` `Node test runner` `GitHub Actions`
+
+**[Live demo](https://yoyito3d1.github.io/self-driving-car/)**
+
+</td>
+</tr>
+<tr>
+<td align="center"><a href="https://yoyito3d1.github.io/rag-portfolio/"><img src="https://raw.githubusercontent.com/Yoyito3D1/rag-portfolio/main/docs/demo.png" height="340" alt="RAG demo answering a question with citations and a 2-D map of retrieved passages"></a></td>
+<td align="center"><a href="https://yoyito3d1.github.io/self-driving-car/"><img src="https://raw.githubusercontent.com/Yoyito3D1/self-driving-car/main/docs/media/training.gif" height="340" alt="Cars training through traffic while the network panel shows the leading car's brain"></a></td>
+</tr>
+</table>
+
+Also built:
+
+- **Swiply** (private repo, happy to demo): my own job-hunt agent. Every night it pulls postings from public APIs, drops the obvious misfits with plain rules, has Claude score the rest against my profile, and puts the top picks in a swipe app (SvelteKit PWA on Cloudflare, with push notifications). It learns from my swipes and stays inside a daily budget.
+- **[PDF Watermark Remover](https://github.com/Yoyito3D1/PDF-Watermark-Remover)**: turns each page into an image, whitens the pale watermark pixels and rebuilds a clean PDF. It grew out of my final-year project on AI watermark removal. `Python` `NumPy` `Pillow`
 
 ---
 
-## 📊 GitHub Stats
+## Experience
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Yoyito3D1&theme=dark)](https://git.io/streak-stats)
+**Parrot Partners** · Junior Growth Specialist · Aug 2025 – present · Tarragona (hybrid)
+A growth agency working with SaaS, travel and health brands in several countries.
 
+- **Clinic data → CRM → ad platforms.** For a chain of dental clinics, a Cloudflare Worker syncs patients and visits from their practice software every night, matches them to CRM leads and sends each conversion to Meta and Google once per person. New logic ships behind a switch and runs in shadow mode for a night before going live. The same data feeds the client's dashboard and monthly KPIs.
+- **WhatsApp and Instagram bots** for the same chain: out-of-hours lead intake and 48 h / 24 h visit confirmations, live in the CRM. I also wrote the architecture for the next step, an LLM conversational bot.
+- **Gym booking-system integrations** for a group of three gyms: automatic direct-debit (SEPA) assignment, a daily sync of new memberships into Google Sheets and the email tool with Slack alerts when something is missed, and lead routing so each centre's WhatsApp gets its own first message.
+- **Weekly reports written by AI agents.** Two scheduled Claude runs pull Google Ads, LinkedIn and the client's tracker and draft a health insurer's executive summary. The runbook has one rule above the rest: never invent a number. I review and send.
+- **Server-side tracking** for a beauty salon: bookings and payments from their POS sent to the Meta Conversions API through n8n.
+- Day to day, campaign work on Google, Bing, Meta and LinkedIn for international clients, including Black Friday for a vacation-rental SaaS across several countries.
+
+**Tennis Park Tarragona** · Tennis and padel camp instructor · 2018 – 2020
 
 ---
 
-## 📫 Contact
+## University projects
 
-- Email: jonjordi.salvadoperez@gmail.com  
-- LinkedIn: [linkedin.com/in/jon-jordi-salvadó-pérez-0a6419303](https://www.linkedin.com/in/jon-jordi-salvadó-pérez-0a6419303/)  
-- Phone: +34 654 377 883
+Computer Science at Universitat Rovira i Virgili. The ones worth a look:
+
+- [Distributed weather processing](https://github.com/Yoyito3D1/SD-P1-Distributed-Weather-Data-Processing-System) and a [sharded key-value store](https://github.com/Yoyito3D1/SD-P2-Distributed-Sharded-Database-System) with replication and fault tolerance · `Python` `gRPC` `RabbitMQ` `Redis`
+- [Patinfly](https://github.com/Yoyito3D1/ASM34-Patinfly), an Android rental app built with Clean Architecture · `Kotlin` `Jetpack Compose` `Room` `Retrofit`
+- [Neural network classifier](https://github.com/Yoyito3D1/AI-P3-Neural-Networks) on clinical data, improved step by step · `Python` `Jupyter`
+- [GARLIC OS](https://github.com/Yoyito3D1/ESO_GarlicOS), a small multitasking OS for the Nintendo DS · `C` `ARM`
+- [Actor system with decorators and proxies](https://github.com/Yoyito3D1/TAP-Actor-System-with-Decorators-and-Proxies) · `Java`
 
 ---
 
-> *"Think like a user, build like an engineer, design like an artist."*
+## Stack
+
+**Daily:** TypeScript · JavaScript · Node.js · Python · SQL · Cloudflare Workers (D1, Pages) · GitHub Actions
+**AI:** LLM APIs and agents (Claude, Workers AI) · RAG · embeddings · evals
+**Web:** React · SvelteKit · REST APIs
+**Data:** PostgreSQL · MySQL · SQLite · Redis · pandas · NumPy
+**Automation:** n8n · Make · webhooks · Meta CAPI · CRM and booking-system APIs
+**Also:** Docker · Linux · Java · Kotlin · C
+
+---
+
+## Elsewhere
+
+- Cisco CyberOps Associate · Cambridge B2 First
+- Hackathons: AI (URV × T-Systems, 2026), cybersecurity (Stronghold PI, 2025), entrepreneurship (FURV–URV Emprèn, 2025)
+- Class representative for five years and a mentor to first-year students at Code URV
+- Catalan and Spanish (native), English (professional), some German
