@@ -1,6 +1,5 @@
 <img src="https://github.com/Yoyito3D1/Yoyito3D1/blob/main/Background_Renewed.png?raw=true" alt="Jon Jordi Salvadó" width="100%">
 
-# Jon Jordi Salvadó
 
 Software engineer in Tarragona, Spain. I build automations, AI agents and data pipelines, mostly in TypeScript/JavaScript and Python, and I like them measured, tested and cheap to run.
 
