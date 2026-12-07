@@ -45,7 +45,7 @@ The tutorial gets a car moving. Most of my work went into making the learning re
 </tr>
 <tr>
 <td align="center"><a href="https://yoyito3d1.github.io/rag-portfolio/"><img src="https://raw.githubusercontent.com/Yoyito3D1/rag-portfolio/main/docs/demo.gif" height="340" alt="RAG demo: a question is asked, then a cited answer and a 2-D map of the retrieved passages appear"></a></td>
-<td align="center"><a href="https://yoyito3d1.github.io/self-driving-car/"><img src="https://raw.githubusercontent.com/Yoyito3D1/self-driving-car/main/docs/media/training.gif" height="340" alt="Cars training through traffic while the network panel shows the leading car's brain"></a></td>
+<td align="center"><a href="https://yoyito3d1.github.io/self-driving-car/"><img src="https://raw.githubusercontent.com/Yoyito3D1/self-driving-car/main/docs/media/training-straight.gif" height="340" alt="Cars training through traffic on a straight road until one clears the track, while the network panel shows the leading car's brain"></a></td>
 </tr>
 </table>
 
