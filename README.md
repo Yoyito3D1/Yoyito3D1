@@ -70,7 +70,7 @@ Also built:
 
 ## Experience
 
-**Parrot Partners** · Junior Growth Specialist · Aug 2025 – present · Tarragona (hybrid)
+**Parrot Partners** · Software Engineer · Aug 2025 – present · Tarragona (hybrid)
 A growth agency working with SaaS, travel and health brands in several countries.
 
 - **Clinic data → CRM → ad platforms.** For a chain of dental clinics, a Cloudflare Worker syncs patients and visits from their practice software every night, matches them to CRM leads and sends each conversion to Meta and Google once per person. New logic ships behind a switch and runs in shadow mode for a night before going live. The same data feeds the client's dashboard and monthly KPIs.
