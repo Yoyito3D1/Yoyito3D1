@@ -1,5 +1,6 @@
 <img src="https://github.com/Yoyito3D1/Yoyito3D1/blob/main/Background_Renewed.png?raw=true" alt="Jon Jordi Salvadó" width="100%">
 
+# Jon Jordi Salvadó
 
 Software engineer in Tarragona, Spain. I build automations, AI agents and data pipelines, mostly in TypeScript/JavaScript and Python, and I like them measured, tested and cheap to run.
 
@@ -48,9 +49,21 @@ The tutorial gets a car moving. Most of my work went into making the learning re
 </tr>
 </table>
 
+### Now building: App Signos
+
+A free app for learning Spanish Sign Language (LSE) vocabulary, installable on any phone, for people who study LSE or have a Deaf person in their life. It's my biggest side project; the repo stays private until the beta.
+
+- **Over 560 signs** in short lessons, using openly licensed videos from ARASAAC that Deaf signers recorded, plus a searchable dictionary whose pages are generated ahead of time.
+- **Spaced repetition (FSRS)**, streaks and achievements that motivate without punishing. A mirror mode uses the front camera so you can practise signing yourself.
+- **Learning together with no server:** share a word list, your progress or a one-minute challenge as a link, or play a pass-the-phone guessing game with your family. No accounts, and progress stays in the browser.
+- **On-device hand tracking** (MediaPipe in a web worker, 21 points per hand). It's the base for fingerspelling practice after the beta.
+- Accessible from the start: works without sound, and has a low-vision mode with full-screen videos and higher contrast. Catalan and Spanish interface.
+- Shipped like a product: a public test version, an Android build with Capacitor, every change tracked as a GitHub issue, and Playwright end-to-end tests on Chromium and WebKit that must pass before every deploy.
+
+`SvelteKit` `Svelte 5` `TypeScript` `IndexedDB` `MediaPipe` `Cloudflare` `Playwright`
+
 Also built:
 
-- **Swiply** (private repo, happy to demo): my own job-hunt agent. Every night it pulls postings from public APIs, drops the obvious misfits with plain rules, has Claude score the rest against my profile, and puts the top picks in a swipe app (SvelteKit PWA on Cloudflare, with push notifications). It learns from my swipes and stays inside a daily budget.
 - **[PDF Watermark Remover](https://github.com/Yoyito3D1/PDF-Watermark-Remover)**: turns each page into an image, whitens the pale watermark pixels and rebuilds a clean PDF. It grew out of my final-year project on AI watermark removal. `Python` `NumPy` `Pillow`
 
 ---
@@ -85,7 +98,7 @@ Computer Science at Universitat Rovira i Virgili. The ones worth a look:
 
 ## Stack
 
-**Daily:** TypeScript · JavaScript · Node.js · Python · SQL · Cloudflare Workers (D1, Pages) · GitHub Actions
+**Daily:** TypeScript · JavaScript · Node.js · Python · SQL · Cloudflare Workers (D1, Pages) · GitHub Actions · Playwright
 **AI:** LLM APIs and agents (Claude, Workers AI) · RAG · embeddings · evals
 **Web:** React · SvelteKit · REST APIs
 **Data:** PostgreSQL · MySQL · SQLite · Redis · pandas · NumPy
