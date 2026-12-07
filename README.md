@@ -87,7 +87,7 @@ A growth agency working with SaaS, travel and health brands in several countries
 
 Computer Science at Universitat Rovira i Virgili. The ones worth a look:
 
-- [Distributed weather processing](https://github.com/Yoyito3D1/SD-P1-Distributed-Weather-Data-Processing-System) and a [sharded key-value store](https://github.com/Yoyito3D1/SD-P2-Distributed-Sharded-Database-System) that moves key ranges as servers join and leave · `Python` `gRPC` `RabbitMQ` `Redis`
+- [Distributed weather processing](https://github.com/Yoyito3D1/SD-P1-Distributed-Weather-Data-Processing-System) and a [sharded key-value store](https://github.com/Yoyito3D1/SD-P2-Distributed-Sharded-Database-System) with a shard master that assigns key ranges to servers · `Python` `gRPC` `RabbitMQ` `Redis`
 - [Neural network classifier](https://github.com/Yoyito3D1/AI-P3-Neural-Networks) on clinical data, improved step by step · `Python` `Jupyter`
 - [GARLIC OS](https://github.com/Yoyito3D1/ESO_GarlicOS), a small multitasking OS for the Nintendo DS · `C` `ARM`
 - [Actor system with decorators and proxies](https://github.com/Yoyito3D1/TAP-Actor-System-with-Decorators-and-Proxies) · `Java`
