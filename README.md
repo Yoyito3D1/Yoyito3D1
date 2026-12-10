@@ -77,7 +77,7 @@ A growth agency working with SaaS, travel and health brands in several countries
 - **WhatsApp and Instagram bots** for the same chain: out-of-hours lead intake and 48 h / 24 h visit confirmations, live in the CRM. I also wrote the architecture for the next step, an LLM conversational bot.
 - **Gym booking-system integrations** for a group of three gyms: automatic direct-debit (SEPA) assignment, a daily sync of new memberships into Google Sheets and the email tool with Slack alerts when something is missed, and lead routing so each centre's WhatsApp gets its own first message.
 - **Server-side tracking** for a beauty salon: bookings and payments from their POS sent to the Meta Conversions API through n8n.
-- Day to day, campaign work on Google, Bing, Meta and LinkedIn for international clients, including Black Friday for a vacation-rental SaaS across several countries.
+- Day to day, campaign work and automatizations on Google, Bing, Meta and LinkedIn for international clients.
 
 **Tennis Park Tarragona** · Tennis and padel camp instructor · 2018 – 2020
 
